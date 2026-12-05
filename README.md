@@ -202,6 +202,10 @@ The HTML report is one self-contained file: inline CSS and a small inline script
 - Projections are straight-line. Seasonal programs, one-time purchases and late invoices will make them wrong in predictable ways.
 - One currency, no multi-year budget periods within a grant, no carryover, no program income, no fringe or indirect rate changes mid-award.
 
+## Related projects
+
+- [budget-var](https://github.com/chasebuilds/budget-var): budget vs actual variance analysis
+
 ## License
 
 MIT. See [LICENSE](LICENSE). Repository: https://github.com/chasebuilds/grant-track
