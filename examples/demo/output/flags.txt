@@ -1,0 +1,17 @@
+Flags: 16 (high 7, medium 8, low 1)
+GT001 high   G-MAPLE    expenses.csv:121     E0120 dated 2025-12-15 is before start of period 2026-01-01 to 2026-12-31 (inclusive)
+GT002 high   G-LANTERN  expenses.csv:175     E0174 category 'alcohol' is on the disallowed list ($186.40 charged)
+GT004 high   G-ORBIT    expenses.csv:169     E0168 unit cost $7,200.00 ($7,200.00 / 1 unit(s)) is at or over equipment threshold $5,000.00 with no approval on file
+GT006 high   G-ORBIT    effort.csv:65        Staff Member C in 2026-03: G-ORBIT 70% + G-RIVER 40% = 110% (also effort.csv:66)
+GT007 high   G-LANTERN  expenses.csv:217     E0216 split rows add to 115% (over 100%); splits applied only up to 100% (allocations.csv:20, allocations.csv:21)
+GT008 high   G-MAPLE    drawdowns.csv:10     D009 on 2026-03-31: cumulative requested $30,000.00 exceeds costs incurred to date $19,642.30 by $10,357.70
+GT013 high   G-COMET    expenses.csv:266     E0265 charges $520.00 to unknown grant 'G-COMET'; not counted anywhere
+GT003 medium G-SPARROW  grants.toml:G-SPARROW 'supplies' actual $11,455.89 vs budget $6,000.00: over by $5,455.89, tolerance is 10.0% of award $40,000.00 = $4,000.00
+GT005 medium G-MAPLE    grants.toml:G-MAPLE  match recorded $1,200.00; pro-rata expected $10,000.00 x 181/365 days = $4,958.90, floor after 15.0% tolerance = $4,215.07
+GT007 medium G-LANTERN  expenses.csv:255     E0254 split rows add to 80% (under 100%); about $62.00 left unallocated (allocations.csv:24, allocations.csv:25)
+GT009 medium G-ORBIT    grants.toml:G-ORBIT  projected under-spend: 91548.17 spent over 273 of 730 days; 91548.17 x 730 / 273 = 244799.14 projected vs award 300000.00; floor $255,000.00 (15.0% tolerance), $55,200.86 (18.4%) of award would go unspent
+GT009 medium G-SPARROW  grants.toml:G-SPARROW projected over-spend: 40274.71 spent over 303 of 365 days; 40274.71 x 365 / 303 = 48515.74 projected vs award 40000.00; over award by $8,515.74
+GT010 medium G-RIVER    expenses.csv:165     E0164 has the same date 2026-02-03, amount $248.19 and vendor 'Paper Lantern Books (fictional)' as E0163 (expenses.csv:164)
+GT011 medium G-RIVER    expenses.csv:196     E0195 charges $1,875.00 per unit to 'travel', cap is $1,500.00
+GT012 medium G-RIVER    expenses.csv:250     E0249 charges $10,400.00, at or over prior-approval threshold $10,000.00 with no approval on file
+GT007 low    -          expenses.csv:226     E0225 $245.00 is not assigned to any grant and has no split rows

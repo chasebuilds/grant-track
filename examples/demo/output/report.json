@@ -1,0 +1,649 @@
+{
+  "org_name": "Example Community Org (fictional)",
+  "as_of": "2026-06-30",
+  "disclaimer": "Synthetic-data tool output. Not accounting, legal, tax or audit advice. Not a system of record.",
+  "grants": {
+    "G-RIVER": {
+      "funder": "Riverbend Imaginary Foundation (fictional)",
+      "name": "Youth Literacy Nights",
+      "award": "240000.00",
+      "period": {
+        "start": "2025-07-01",
+        "end": "2027-06-30",
+        "total_days": 730,
+        "elapsed_days": 365
+      },
+      "payment": "reimbursement",
+      "expended": "117058.82",
+      "direct": "108044.38",
+      "remaining": "122941.18",
+      "pct_spent": "48.8",
+      "pct_elapsed": "50.0",
+      "burn_ratio": "0.98",
+      "budget_vs_actual": [
+        {
+          "category": "personnel",
+          "budget": "120000.00",
+          "actual": "56400.00",
+          "variance": "63600.00",
+          "pct_used": "47.0"
+        },
+        {
+          "category": "fringe",
+          "budget": "24000.00",
+          "actual": "11280.00",
+          "variance": "12720.00",
+          "pct_used": "47.0"
+        },
+        {
+          "category": "supplies",
+          "budget": "18000.00",
+          "actual": "7696.38",
+          "variance": "10303.62",
+          "pct_used": "42.8"
+        },
+        {
+          "category": "travel",
+          "budget": "6000.00",
+          "actual": "4275.00",
+          "variance": "1725.00",
+          "pct_used": "71.3"
+        },
+        {
+          "category": "equipment",
+          "budget": "12000.00",
+          "actual": "6500.00",
+          "variance": "5500.00",
+          "pct_used": "54.2"
+        },
+        {
+          "category": "participant_support",
+          "budget": "30000.00",
+          "actual": "9000.00",
+          "variance": "21000.00",
+          "pct_used": "30.0"
+        },
+        {
+          "category": "contractual",
+          "budget": "8400.00",
+          "actual": "10400.00",
+          "variance": "-2000.00",
+          "pct_used": "123.8"
+        },
+        {
+          "category": "rent",
+          "budget": "3600.00",
+          "actual": "2400.00",
+          "variance": "1200.00",
+          "pct_used": "66.7"
+        },
+        {
+          "category": "utilities",
+          "budget": "0",
+          "actual": "93.00",
+          "variance": "-93.00",
+          "pct_used": null
+        },
+        {
+          "category": "indirect",
+          "budget": "18000.00",
+          "actual": "9014.44",
+          "variance": "8985.56",
+          "pct_used": "50.1"
+        }
+      ],
+      "indirect": {
+        "base_type": "mtdc",
+        "rate_pct": "10",
+        "tdc": "108044.38",
+        "excluded_by_category": {
+          "equipment": "6500.00",
+          "participant_support": "9000.00",
+          "rent": "2400.00"
+        },
+        "subaward_excess": {},
+        "base": "90144.38",
+        "amount": "9014.44"
+      },
+      "match": {
+        "required": "24000.00",
+        "recorded": "12500.00",
+        "expected_to_date": "12000.00"
+      },
+      "drawdown": {
+        "requested": "97239.94",
+        "received": "68006.90",
+        "pending": "29233.04",
+        "position": "receivable",
+        "amount": "49051.92"
+      },
+      "projection": {
+        "projected": "234117.64",
+        "math": "117058.82 spent over 365 of 730 days; 117058.82 x 730 / 365 = 234117.64 projected vs award 240000.00"
+      },
+      "effort_salary": "56400.00"
+    },
+    "G-LANTERN": {
+      "funder": "Lantern Street Pretend Trust (fictional)",
+      "name": "Neighborhood Food Pantry",
+      "award": "150000.00",
+      "period": {
+        "start": "2025-01-01",
+        "end": "2026-12-31",
+        "total_days": 730,
+        "elapsed_days": 546
+      },
+      "payment": "advance",
+      "expended": "111319.36",
+      "direct": "103073.48",
+      "remaining": "38680.64",
+      "pct_spent": "74.2",
+      "pct_elapsed": "74.8",
+      "burn_ratio": "0.99",
+      "budget_vs_actual": [
+        {
+          "category": "personnel",
+          "budget": "70000.00",
+          "actual": "52650.00",
+          "variance": "17350.00",
+          "pct_used": "75.2"
+        },
+        {
+          "category": "supplies",
+          "budget": "44000.00",
+          "actual": "30605.92",
+          "variance": "13394.08",
+          "pct_used": "69.6"
+        },
+        {
+          "category": "rent",
+          "budget": "12000.00",
+          "actual": "10800.00",
+          "variance": "1200.00",
+          "pct_used": "90.0"
+        },
+        {
+          "category": "travel",
+          "budget": "3000.00",
+          "actual": "2019.45",
+          "variance": "980.55",
+          "pct_used": "67.3"
+        },
+        {
+          "category": "contractual",
+          "budget": "9888.89",
+          "actual": "6656.71",
+          "variance": "3232.18",
+          "pct_used": "67.3"
+        },
+        {
+          "category": "alcohol",
+          "budget": "0",
+          "actual": "186.40",
+          "variance": "-186.40",
+          "pct_used": null
+        },
+        {
+          "category": "utilities",
+          "budget": "0",
+          "actual": "155.00",
+          "variance": "-155.00",
+          "pct_used": null
+        },
+        {
+          "category": "indirect",
+          "budget": "11111.11",
+          "actual": "8245.88",
+          "variance": "2865.23",
+          "pct_used": "74.2"
+        }
+      ],
+      "indirect": {
+        "base_type": "tdc",
+        "rate_pct": "8",
+        "tdc": "103073.48",
+        "excluded_by_category": {},
+        "subaward_excess": {},
+        "base": "103073.48",
+        "amount": "8245.88"
+      },
+      "match": {
+        "required": "0.00",
+        "recorded": "0",
+        "expected_to_date": "0.00"
+      },
+      "drawdown": {
+        "requested": "115000.00",
+        "received": "115000.00",
+        "pending": "0.00",
+        "position": "cash on hand",
+        "amount": "3680.64"
+      },
+      "projection": {
+        "projected": "148833.58",
+        "math": "111319.36 spent over 546 of 730 days; 111319.36 x 730 / 546 = 148833.58 projected vs award 150000.00"
+      },
+      "effort_salary": "52650.00"
+    },
+    "G-MAPLE": {
+      "funder": "Maple Hollow Make-Believe Fund (fictional)",
+      "name": "Senior Ride Share",
+      "award": "90000.00",
+      "period": {
+        "start": "2026-01-01",
+        "end": "2026-12-31",
+        "total_days": 365,
+        "elapsed_days": 181
+      },
+      "payment": "reimbursement",
+      "expended": "44383.57",
+      "direct": "38594.41",
+      "remaining": "45616.43",
+      "pct_spent": "49.3",
+      "pct_elapsed": "49.6",
+      "burn_ratio": "0.99",
+      "budget_vs_actual": [
+        {
+          "category": "personnel",
+          "budget": "40000.00",
+          "actual": "19200.00",
+          "variance": "20800.00",
+          "pct_used": "48.0"
+        },
+        {
+          "category": "fringe",
+          "budget": "8000.00",
+          "actual": "3840.00",
+          "variance": "4160.00",
+          "pct_used": "48.0"
+        },
+        {
+          "category": "vehicle_ops",
+          "budget": "24000.00",
+          "actual": "11306.30",
+          "variance": "12693.70",
+          "pct_used": "47.1"
+        },
+        {
+          "category": "supplies",
+          "budget": "8000.00",
+          "actual": "4248.11",
+          "variance": "3751.89",
+          "pct_used": "53.1"
+        },
+        {
+          "category": "indirect",
+          "budget": "10000.00",
+          "actual": "5789.16",
+          "variance": "4210.84",
+          "pct_used": "57.9"
+        }
+      ],
+      "indirect": {
+        "base_type": "mtdc",
+        "rate_pct": "15",
+        "tdc": "38594.41",
+        "excluded_by_category": {},
+        "subaward_excess": {},
+        "base": "38594.41",
+        "amount": "5789.16"
+      },
+      "match": {
+        "required": "10000.00",
+        "recorded": "1200.00",
+        "expected_to_date": "4958.90"
+      },
+      "drawdown": {
+        "requested": "30000.00",
+        "received": "30000.00",
+        "pending": "0.00",
+        "position": "receivable",
+        "amount": "14383.57"
+      },
+      "projection": {
+        "projected": "89502.78",
+        "math": "44383.57 spent over 181 of 365 days; 44383.57 x 365 / 181 = 89502.78 projected vs award 90000.00"
+      },
+      "effort_salary": "19200.00"
+    },
+    "G-ORBIT": {
+      "funder": "Orbit Placeholder County Program (fictional)",
+      "name": "Workforce Skills Cohort",
+      "award": "300000.00",
+      "period": {
+        "start": "2025-10-01",
+        "end": "2027-09-30",
+        "total_days": 730,
+        "elapsed_days": 273
+      },
+      "payment": "reimbursement",
+      "expended": "91548.17",
+      "direct": "83592.13",
+      "remaining": "208451.83",
+      "pct_spent": "30.5",
+      "pct_elapsed": "37.4",
+      "burn_ratio": "0.82",
+      "budget_vs_actual": [
+        {
+          "category": "personnel",
+          "budget": "110000.00",
+          "actual": "30125.00",
+          "variance": "79875.00",
+          "pct_used": "27.4"
+        },
+        {
+          "category": "fringe",
+          "budget": "22000.00",
+          "actual": "6025.00",
+          "variance": "15975.00",
+          "pct_used": "27.4"
+        },
+        {
+          "category": "subaward",
+          "budget": "60000.00",
+          "actual": "30500.00",
+          "variance": "29500.00",
+          "pct_used": "50.8"
+        },
+        {
+          "category": "participant_support",
+          "budget": "40000.00",
+          "actual": "2991.78",
+          "variance": "37008.22",
+          "pct_used": "7.5"
+        },
+        {
+          "category": "supplies",
+          "budget": "15000.00",
+          "actual": "1402.40",
+          "variance": "13597.60",
+          "pct_used": "9.3"
+        },
+        {
+          "category": "travel",
+          "budget": "8000.00",
+          "actual": "747.95",
+          "variance": "7252.05",
+          "pct_used": "9.3"
+        },
+        {
+          "category": "equipment",
+          "budget": "15000.00",
+          "actual": "11800.00",
+          "variance": "3200.00",
+          "pct_used": "78.7"
+        },
+        {
+          "category": "indirect",
+          "budget": "30000.00",
+          "actual": "7956.04",
+          "variance": "22043.96",
+          "pct_used": "26.5"
+        }
+      ],
+      "indirect": {
+        "base_type": "mtdc",
+        "rate_pct": "12",
+        "tdc": "83592.13",
+        "excluded_by_category": {
+          "equipment": "11800.00",
+          "participant_support": "2991.78"
+        },
+        "subaward_excess": {
+          "Partner Org A (fictional)": "2500.00"
+        },
+        "base": "66300.35",
+        "amount": "7956.04"
+      },
+      "match": {
+        "required": "30000.00",
+        "recorded": "11000.00",
+        "expected_to_date": "11219.18"
+      },
+      "drawdown": {
+        "requested": "75232.92",
+        "received": "49837.82",
+        "pending": "25395.10",
+        "position": "receivable",
+        "amount": "41710.35"
+      },
+      "projection": {
+        "projected": "244799.14",
+        "math": "91548.17 spent over 273 of 730 days; 91548.17 x 730 / 273 = 244799.14 projected vs award 300000.00"
+      },
+      "effort_salary": "30125.00"
+    },
+    "G-SPARROW": {
+      "funder": "Sparrow Sample Arts Council (fictional)",
+      "name": "Community Mural Project",
+      "award": "40000.00",
+      "period": {
+        "start": "2025-09-01",
+        "end": "2026-08-31",
+        "total_days": 365,
+        "elapsed_days": 303
+      },
+      "payment": "advance",
+      "expended": "40274.71",
+      "direct": "38356.87",
+      "remaining": "-274.71",
+      "pct_spent": "100.7",
+      "pct_elapsed": "83.0",
+      "burn_ratio": "1.21",
+      "budget_vs_actual": [
+        {
+          "category": "personnel",
+          "budget": "18000.00",
+          "actual": "15200.00",
+          "variance": "2800.00",
+          "pct_used": "84.4"
+        },
+        {
+          "category": "supplies",
+          "budget": "6000.00",
+          "actual": "11455.89",
+          "variance": "-5455.89",
+          "pct_used": "190.9"
+        },
+        {
+          "category": "contractual",
+          "budget": "12000.00",
+          "actual": "9961.64",
+          "variance": "2038.36",
+          "pct_used": "83.0"
+        },
+        {
+          "category": "travel",
+          "budget": "2095.24",
+          "actual": "1739.34",
+          "variance": "355.90",
+          "pct_used": "83.0"
+        },
+        {
+          "category": "indirect",
+          "budget": "1904.76",
+          "actual": "1917.84",
+          "variance": "-13.08",
+          "pct_used": "100.7"
+        }
+      ],
+      "indirect": {
+        "base_type": "tdc",
+        "rate_pct": "5",
+        "tdc": "38356.87",
+        "excluded_by_category": {},
+        "subaward_excess": {},
+        "base": "38356.87",
+        "amount": "1917.84"
+      },
+      "match": {
+        "required": "0.00",
+        "recorded": "0",
+        "expected_to_date": "0.00"
+      },
+      "drawdown": {
+        "requested": "35000.00",
+        "received": "35000.00",
+        "pending": "0.00",
+        "position": "receivable",
+        "amount": "5274.71"
+      },
+      "projection": {
+        "projected": "48515.74",
+        "math": "40274.71 spent over 303 of 365 days; 40274.71 x 365 / 303 = 48515.74 projected vs award 40000.00"
+      },
+      "effort_salary": "15200.00"
+    }
+  },
+  "unassigned_total": "245.00",
+  "flag_counts": {
+    "high": 7,
+    "medium": 8,
+    "low": 1
+  },
+  "flags": [
+    {
+      "id": "GT001",
+      "severity": "high",
+      "grant_id": "G-MAPLE",
+      "ref": "expenses.csv:121",
+      "title": "Expense outside grant period",
+      "message": "E0120 dated 2025-12-15 is before start of period 2026-01-01 to 2026-12-31 (inclusive)"
+    },
+    {
+      "id": "GT002",
+      "severity": "high",
+      "grant_id": "G-LANTERN",
+      "ref": "expenses.csv:175",
+      "title": "Disallowed category",
+      "message": "E0174 category 'alcohol' is on the disallowed list ($186.40 charged)"
+    },
+    {
+      "id": "GT004",
+      "severity": "high",
+      "grant_id": "G-ORBIT",
+      "ref": "expenses.csv:169",
+      "title": "Equipment at or over threshold without prior approval",
+      "message": "E0168 unit cost $7,200.00 ($7,200.00 / 1 unit(s)) is at or over equipment threshold $5,000.00 with no approval on file"
+    },
+    {
+      "id": "GT006",
+      "severity": "high",
+      "grant_id": "G-ORBIT",
+      "ref": "effort.csv:65",
+      "title": "Effort over 100% across grants",
+      "message": "Staff Member C in 2026-03: G-ORBIT 70% + G-RIVER 40% = 110% (also effort.csv:66)"
+    },
+    {
+      "id": "GT007",
+      "severity": "high",
+      "grant_id": "G-LANTERN",
+      "ref": "expenses.csv:217",
+      "title": "Unallocated or mis-allocated expense",
+      "message": "E0216 split rows add to 115% (over 100%); splits applied only up to 100% (allocations.csv:20, allocations.csv:21)"
+    },
+    {
+      "id": "GT008",
+      "severity": "high",
+      "grant_id": "G-MAPLE",
+      "ref": "drawdowns.csv:10",
+      "title": "Drawdown exceeds expenditures (reimbursement grant)",
+      "message": "D009 on 2026-03-31: cumulative requested $30,000.00 exceeds costs incurred to date $19,642.30 by $10,357.70"
+    },
+    {
+      "id": "GT013",
+      "severity": "high",
+      "grant_id": "G-COMET",
+      "ref": "expenses.csv:266",
+      "title": "Reference to unknown grant or expense",
+      "message": "E0265 charges $520.00 to unknown grant 'G-COMET'; not counted anywhere"
+    },
+    {
+      "id": "GT003",
+      "severity": "medium",
+      "grant_id": "G-SPARROW",
+      "ref": "grants.toml:G-SPARROW",
+      "title": "Category over budget beyond rebudget tolerance",
+      "message": "'supplies' actual $11,455.89 vs budget $6,000.00: over by $5,455.89, tolerance is 10.0% of award $40,000.00 = $4,000.00"
+    },
+    {
+      "id": "GT005",
+      "severity": "medium",
+      "grant_id": "G-MAPLE",
+      "ref": "grants.toml:G-MAPLE",
+      "title": "Match behind schedule or short at period end",
+      "message": "match recorded $1,200.00; pro-rata expected $10,000.00 x 181/365 days = $4,958.90, floor after 15.0% tolerance = $4,215.07"
+    },
+    {
+      "id": "GT007",
+      "severity": "medium",
+      "grant_id": "G-LANTERN",
+      "ref": "expenses.csv:255",
+      "title": "Unallocated or mis-allocated expense",
+      "message": "E0254 split rows add to 80% (under 100%); about $62.00 left unallocated (allocations.csv:24, allocations.csv:25)"
+    },
+    {
+      "id": "GT009",
+      "severity": "medium",
+      "grant_id": "G-ORBIT",
+      "ref": "grants.toml:G-ORBIT",
+      "title": "Spending pace risk (linear projection)",
+      "message": "projected under-spend: 91548.17 spent over 273 of 730 days; 91548.17 x 730 / 273 = 244799.14 projected vs award 300000.00; floor $255,000.00 (15.0% tolerance), $55,200.86 (18.4%) of award would go unspent"
+    },
+    {
+      "id": "GT009",
+      "severity": "medium",
+      "grant_id": "G-SPARROW",
+      "ref": "grants.toml:G-SPARROW",
+      "title": "Spending pace risk (linear projection)",
+      "message": "projected over-spend: 40274.71 spent over 303 of 365 days; 40274.71 x 365 / 303 = 48515.74 projected vs award 40000.00; over award by $8,515.74"
+    },
+    {
+      "id": "GT010",
+      "severity": "medium",
+      "grant_id": "G-RIVER",
+      "ref": "expenses.csv:165",
+      "title": "Possible duplicate expense",
+      "message": "E0164 has the same date 2026-02-03, amount $248.19 and vendor 'Paper Lantern Books (fictional)' as E0163 (expenses.csv:164)"
+    },
+    {
+      "id": "GT011",
+      "severity": "medium",
+      "grant_id": "G-RIVER",
+      "ref": "expenses.csv:196",
+      "title": "Per-item cap exceeded",
+      "message": "E0195 charges $1,875.00 per unit to 'travel', cap is $1,500.00"
+    },
+    {
+      "id": "GT012",
+      "severity": "medium",
+      "grant_id": "G-RIVER",
+      "ref": "expenses.csv:250",
+      "title": "Prior-approval threshold exceeded without approval",
+      "message": "E0249 charges $10,400.00, at or over prior-approval threshold $10,000.00 with no approval on file"
+    },
+    {
+      "id": "GT007",
+      "severity": "low",
+      "grant_id": "",
+      "ref": "expenses.csv:226",
+      "title": "Unallocated or mis-allocated expense",
+      "message": "E0225 $245.00 is not assigned to any grant and has no split rows"
+    }
+  ],
+  "flag_catalog": {
+    "GT001": "Expense outside grant period",
+    "GT002": "Disallowed category",
+    "GT003": "Category over budget beyond rebudget tolerance",
+    "GT004": "Equipment at or over threshold without prior approval",
+    "GT005": "Match behind schedule or short at period end",
+    "GT006": "Effort over 100% across grants",
+    "GT007": "Unallocated or mis-allocated expense",
+    "GT008": "Drawdown exceeds expenditures (reimbursement grant)",
+    "GT009": "Spending pace risk (linear projection)",
+    "GT010": "Possible duplicate expense",
+    "GT011": "Per-item cap exceeded",
+    "GT012": "Prior-approval threshold exceeded without approval",
+    "GT013": "Reference to unknown grant or expense"
+  }
+}

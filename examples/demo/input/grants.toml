@@ -1,0 +1,136 @@
+# Synthetic demo data. Organization, funders, vendors and people are fictional.
+[settings]
+org_name = "Example Community Org (fictional)"
+as_of = 2026-06-30
+rebudget_tolerance_pct = "10"
+mtdc_excluded_categories = ["equipment", "participant_support", "rent"]
+subaward_category = "subaward"
+subaward_mtdc_cap = "25000.00"
+pace_tolerance_pct = "15"
+pace_min_elapsed_pct = "15"
+
+[[grants]]
+id = "G-RIVER"
+funder = "Riverbend Imaginary Foundation (fictional)"
+name = "Youth Literacy Nights"
+award = "240000.00"
+start = 2025-07-01
+end = 2027-06-30
+indirect_rate_pct = "10"
+indirect_base = "mtdc"
+match_required = "24000.00"
+payment = "reimbursement"
+
+[grants.budget]
+personnel = "120000.00"
+fringe = "24000.00"
+supplies = "18000.00"
+travel = "6000.00"
+equipment = "12000.00"
+participant_support = "30000.00"
+contractual = "8400.00"
+rent = "3600.00"
+indirect = "18000.00"
+
+[grants.rules]
+disallowed_categories = ["alcohol", "entertainment", "lobbying"]
+item_caps = { travel = "1500.00" }
+prior_approval_threshold = "10000.00"
+equipment_threshold = "5000.00"
+approved_expenses = ["E0098"]
+
+[[grants]]
+id = "G-LANTERN"
+funder = "Lantern Street Pretend Trust (fictional)"
+name = "Neighborhood Food Pantry"
+award = "150000.00"
+start = 2025-01-01
+end = 2026-12-31
+indirect_rate_pct = "8"
+indirect_base = "tdc"
+match_required = "0.00"
+payment = "advance"
+
+[grants.budget]
+personnel = "70000.00"
+supplies = "44000.00"
+rent = "12000.00"
+travel = "3000.00"
+contractual = "9888.89"
+indirect = "11111.11"
+
+[grants.rules]
+disallowed_categories = ["alcohol", "entertainment"]
+equipment_threshold = "5000.00"
+
+[[grants]]
+id = "G-MAPLE"
+funder = "Maple Hollow Make-Believe Fund (fictional)"
+name = "Senior Ride Share"
+award = "90000.00"
+start = 2026-01-01
+end = 2026-12-31
+indirect_rate_pct = "15"
+indirect_base = "mtdc"
+match_required = "10000.00"
+payment = "reimbursement"
+
+[grants.budget]
+personnel = "40000.00"
+fringe = "8000.00"
+vehicle_ops = "24000.00"
+supplies = "8000.00"
+indirect = "10000.00"
+
+[grants.rules]
+allowed_categories = ["personnel", "fringe", "vehicle_ops", "supplies", "travel"]
+equipment_threshold = "5000.00"
+
+[[grants]]
+id = "G-ORBIT"
+funder = "Orbit Placeholder County Program (fictional)"
+name = "Workforce Skills Cohort"
+award = "300000.00"
+start = 2025-10-01
+end = 2027-09-30
+indirect_rate_pct = "12"
+indirect_base = "mtdc"
+match_required = "30000.00"
+payment = "reimbursement"
+
+[grants.budget]
+personnel = "110000.00"
+fringe = "22000.00"
+subaward = "60000.00"
+participant_support = "40000.00"
+supplies = "15000.00"
+travel = "8000.00"
+equipment = "15000.00"
+indirect = "30000.00"
+
+[grants.rules]
+disallowed_categories = ["alcohol", "entertainment", "lobbying"]
+equipment_threshold = "5000.00"
+
+[[grants]]
+id = "G-SPARROW"
+funder = "Sparrow Sample Arts Council (fictional)"
+name = "Community Mural Project"
+award = "40000.00"
+start = 2025-09-01
+end = 2026-08-31
+indirect_rate_pct = "5"
+indirect_base = "tdc"
+match_required = "0.00"
+payment = "advance"
+
+[grants.budget]
+personnel = "18000.00"
+supplies = "6000.00"
+contractual = "12000.00"
+travel = "2095.24"
+indirect = "1904.76"
+
+[grants.rules]
+disallowed_categories = ["alcohol", "entertainment"]
+equipment_threshold = "5000.00"

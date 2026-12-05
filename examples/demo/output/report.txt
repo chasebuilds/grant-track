@@ -1,0 +1,164 @@
+grant-track report: Example Community Org (fictional)
+As of 2026-06-30. Synthetic-data tool output. Not accounting, legal, tax or audit advice. Not a system of record.
+
+== G-RIVER: Youth Literacy Nights
+Funder: Riverbend Imaginary Foundation (fictional)
+Period: 2025-07-01 to 2027-06-30 (730 days, inclusive); payment: reimbursement
+Award $240,000.00 | expended $117,058.82 (48.8%) | remaining $122,941.18
+Period elapsed 365/730 days (50.0%); burn ratio 0.98 (1.00 = on pace)
+
+Category                  Budget       Actual     Variance    Used
+-------------------  -----------  -----------  -----------  ------
+personnel            $120,000.00   $56,400.00   $63,600.00   47.0%
+fringe                $24,000.00   $11,280.00   $12,720.00   47.0%
+supplies              $18,000.00    $7,696.38   $10,303.62   42.8%
+travel                 $6,000.00    $4,275.00    $1,725.00   71.3%
+equipment             $12,000.00    $6,500.00    $5,500.00   54.2%
+participant_support   $30,000.00    $9,000.00   $21,000.00   30.0%
+contractual            $8,400.00   $10,400.00   -$2,000.00  123.8%
+rent                   $3,600.00    $2,400.00    $1,200.00   66.7%
+utilities                  $0.00       $93.00      -$93.00     n/a
+indirect              $18,000.00    $9,014.44    $8,985.56   50.1%
+TOTAL                $240,000.00  $117,058.82  $122,941.18   48.8%
+
+Indirect (MTDC base, rate 10%):
+  Total direct costs (TDC)             $108,044.38
+  less excluded 'equipment'             -$6,500.00
+  less excluded 'participant_support'   -$9,000.00
+  less excluded 'rent'                  -$2,400.00
+  MTDC base                             $90,144.38
+  Indirect = $90,144.38 x 10% = $9,014.44 (half-up to cents)
+
+Match: $12,500.00 of $24,000.00 required (52.1%); pro-rata expected to date $12,000.00
+Drawdowns: requested $97,239.94, received $68,006.90, pending $29,233.04; receivable $49,051.92
+Effort-implied salary to date: $56,400.00 (from effort.csv, not added to actuals)
+Projection: 117058.82 spent over 365 of 730 days; 117058.82 x 730 / 365 = 234117.64 projected vs award 240000.00
+
+== G-LANTERN: Neighborhood Food Pantry
+Funder: Lantern Street Pretend Trust (fictional)
+Period: 2025-01-01 to 2026-12-31 (730 days, inclusive); payment: advance
+Award $150,000.00 | expended $111,319.36 (74.2%) | remaining $38,680.64
+Period elapsed 546/730 days (74.8%); burn ratio 0.99 (1.00 = on pace)
+
+Category          Budget       Actual    Variance   Used
+-----------  -----------  -----------  ----------  -----
+personnel     $70,000.00   $52,650.00  $17,350.00  75.2%
+supplies      $44,000.00   $30,605.92  $13,394.08  69.6%
+rent          $12,000.00   $10,800.00   $1,200.00  90.0%
+travel         $3,000.00    $2,019.45     $980.55  67.3%
+contractual    $9,888.89    $6,656.71   $3,232.18  67.3%
+alcohol            $0.00      $186.40    -$186.40    n/a
+utilities          $0.00      $155.00    -$155.00    n/a
+indirect      $11,111.11    $8,245.88   $2,865.23  74.2%
+TOTAL        $150,000.00  $111,319.36  $38,680.64  74.2%
+
+Indirect (TDC base, rate 8%):
+  Total direct costs (TDC)  $103,073.48
+  TDC base                  $103,073.48
+  Indirect = $103,073.48 x 8% = $8,245.88 (half-up to cents)
+
+Match: none required (recorded $0.00)
+Drawdowns: requested $115,000.00, received $115,000.00, pending $0.00; cash on hand $3,680.64
+Effort-implied salary to date: $52,650.00 (from effort.csv, not added to actuals)
+Projection: 111319.36 spent over 546 of 730 days; 111319.36 x 730 / 546 = 148833.58 projected vs award 150000.00
+
+== G-MAPLE: Senior Ride Share
+Funder: Maple Hollow Make-Believe Fund (fictional)
+Period: 2026-01-01 to 2026-12-31 (365 days, inclusive); payment: reimbursement
+Award $90,000.00 | expended $44,383.57 (49.3%) | remaining $45,616.43
+Period elapsed 181/365 days (49.6%); burn ratio 0.99 (1.00 = on pace)
+
+Category         Budget      Actual    Variance   Used
+-----------  ----------  ----------  ----------  -----
+personnel    $40,000.00  $19,200.00  $20,800.00  48.0%
+fringe        $8,000.00   $3,840.00   $4,160.00  48.0%
+vehicle_ops  $24,000.00  $11,306.30  $12,693.70  47.1%
+supplies      $8,000.00   $4,248.11   $3,751.89  53.1%
+indirect     $10,000.00   $5,789.16   $4,210.84  57.9%
+TOTAL        $90,000.00  $44,383.57  $45,616.43  49.3%
+
+Indirect (MTDC base, rate 15%):
+  Total direct costs (TDC)  $38,594.41
+  MTDC base                 $38,594.41
+  Indirect = $38,594.41 x 15% = $5,789.16 (half-up to cents)
+
+Match: $1,200.00 of $10,000.00 required (12.0%); pro-rata expected to date $4,958.90
+Drawdowns: requested $30,000.00, received $30,000.00, pending $0.00; receivable $14,383.57
+Effort-implied salary to date: $19,200.00 (from effort.csv, not added to actuals)
+Projection: 44383.57 spent over 181 of 365 days; 44383.57 x 365 / 181 = 89502.78 projected vs award 90000.00
+
+== G-ORBIT: Workforce Skills Cohort
+Funder: Orbit Placeholder County Program (fictional)
+Period: 2025-10-01 to 2027-09-30 (730 days, inclusive); payment: reimbursement
+Award $300,000.00 | expended $91,548.17 (30.5%) | remaining $208,451.83
+Period elapsed 273/730 days (37.4%); burn ratio 0.82 (1.00 = on pace)
+
+Category                  Budget      Actual     Variance   Used
+-------------------  -----------  ----------  -----------  -----
+personnel            $110,000.00  $30,125.00   $79,875.00  27.4%
+fringe                $22,000.00   $6,025.00   $15,975.00  27.4%
+subaward              $60,000.00  $30,500.00   $29,500.00  50.8%
+participant_support   $40,000.00   $2,991.78   $37,008.22   7.5%
+supplies              $15,000.00   $1,402.40   $13,597.60   9.3%
+travel                 $8,000.00     $747.95    $7,252.05   9.3%
+equipment             $15,000.00  $11,800.00    $3,200.00  78.7%
+indirect              $30,000.00   $7,956.04   $22,043.96  26.5%
+TOTAL                $300,000.00  $91,548.17  $208,451.83  30.5%
+
+Indirect (MTDC base, rate 12%):
+  Total direct costs (TDC)                                               $83,592.13
+  less excluded 'equipment'                                             -$11,800.00
+  less excluded 'participant_support'                                    -$2,991.78
+  less subaward over cap: Partner Org A (fictional) (total $27,500.00)   -$2,500.00
+  MTDC base                                                              $66,300.35
+  Indirect = $66,300.35 x 12% = $7,956.04 (half-up to cents)
+
+Match: $11,000.00 of $30,000.00 required (36.7%); pro-rata expected to date $11,219.18
+Drawdowns: requested $75,232.92, received $49,837.82, pending $25,395.10; receivable $41,710.35
+Effort-implied salary to date: $30,125.00 (from effort.csv, not added to actuals)
+Projection: 91548.17 spent over 273 of 730 days; 91548.17 x 730 / 273 = 244799.14 projected vs award 300000.00
+
+== G-SPARROW: Community Mural Project
+Funder: Sparrow Sample Arts Council (fictional)
+Period: 2025-09-01 to 2026-08-31 (365 days, inclusive); payment: advance
+Award $40,000.00 | expended $40,274.71 (100.7%) | remaining -$274.71
+Period elapsed 303/365 days (83.0%); burn ratio 1.21 (1.00 = on pace)
+
+Category         Budget      Actual    Variance    Used
+-----------  ----------  ----------  ----------  ------
+personnel    $18,000.00  $15,200.00   $2,800.00   84.4%
+supplies      $6,000.00  $11,455.89  -$5,455.89  190.9%
+contractual  $12,000.00   $9,961.64   $2,038.36   83.0%
+travel        $2,095.24   $1,739.34     $355.90   83.0%
+indirect      $1,904.76   $1,917.84     -$13.08  100.7%
+TOTAL        $40,000.00  $40,274.71    -$274.71  100.7%
+
+Indirect (TDC base, rate 5%):
+  Total direct costs (TDC)  $38,356.87
+  TDC base                  $38,356.87
+  Indirect = $38,356.87 x 5% = $1,917.84 (half-up to cents)
+
+Match: none required (recorded $0.00)
+Drawdowns: requested $35,000.00, received $35,000.00, pending $0.00; receivable $5,274.71
+Effort-implied salary to date: $15,200.00 (from effort.csv, not added to actuals)
+Projection: 40274.71 spent over 303 of 365 days; 40274.71 x 365 / 303 = 48515.74 projected vs award 40000.00
+
+Unassigned expenses (not charged to any grant): $245.00
+
+Flags: 16 (high 7, medium 8, low 1)
+GT001 high   G-MAPLE    expenses.csv:121     E0120 dated 2025-12-15 is before start of period 2026-01-01 to 2026-12-31 (inclusive)
+GT002 high   G-LANTERN  expenses.csv:175     E0174 category 'alcohol' is on the disallowed list ($186.40 charged)
+GT004 high   G-ORBIT    expenses.csv:169     E0168 unit cost $7,200.00 ($7,200.00 / 1 unit(s)) is at or over equipment threshold $5,000.00 with no approval on file
+GT006 high   G-ORBIT    effort.csv:65        Staff Member C in 2026-03: G-ORBIT 70% + G-RIVER 40% = 110% (also effort.csv:66)
+GT007 high   G-LANTERN  expenses.csv:217     E0216 split rows add to 115% (over 100%); splits applied only up to 100% (allocations.csv:20, allocations.csv:21)
+GT008 high   G-MAPLE    drawdowns.csv:10     D009 on 2026-03-31: cumulative requested $30,000.00 exceeds costs incurred to date $19,642.30 by $10,357.70
+GT013 high   G-COMET    expenses.csv:266     E0265 charges $520.00 to unknown grant 'G-COMET'; not counted anywhere
+GT003 medium G-SPARROW  grants.toml:G-SPARROW 'supplies' actual $11,455.89 vs budget $6,000.00: over by $5,455.89, tolerance is 10.0% of award $40,000.00 = $4,000.00
+GT005 medium G-MAPLE    grants.toml:G-MAPLE  match recorded $1,200.00; pro-rata expected $10,000.00 x 181/365 days = $4,958.90, floor after 15.0% tolerance = $4,215.07
+GT007 medium G-LANTERN  expenses.csv:255     E0254 split rows add to 80% (under 100%); about $62.00 left unallocated (allocations.csv:24, allocations.csv:25)
+GT009 medium G-ORBIT    grants.toml:G-ORBIT  projected under-spend: 91548.17 spent over 273 of 730 days; 91548.17 x 730 / 273 = 244799.14 projected vs award 300000.00; floor $255,000.00 (15.0% tolerance), $55,200.86 (18.4%) of award would go unspent
+GT009 medium G-SPARROW  grants.toml:G-SPARROW projected over-spend: 40274.71 spent over 303 of 365 days; 40274.71 x 365 / 303 = 48515.74 projected vs award 40000.00; over award by $8,515.74
+GT010 medium G-RIVER    expenses.csv:165     E0164 has the same date 2026-02-03, amount $248.19 and vendor 'Paper Lantern Books (fictional)' as E0163 (expenses.csv:164)
+GT011 medium G-RIVER    expenses.csv:196     E0195 charges $1,875.00 per unit to 'travel', cap is $1,500.00
+GT012 medium G-RIVER    expenses.csv:250     E0249 charges $10,400.00, at or over prior-approval threshold $10,000.00 with no approval on file
+GT007 low    -          expenses.csv:226     E0225 $245.00 is not assigned to any grant and has no split rows

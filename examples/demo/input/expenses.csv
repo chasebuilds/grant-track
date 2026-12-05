@@ -1,0 +1,300 @@
+id,date,amount,vendor,account,grant_id,category,description,units,cost_share
+E0001,2025-01-01,600.00,Oak Plaza Leasing (fictional),5800,G-LANTERN,rent,Rent 2025-01,1,false
+E0002,2025-01-06,1049.41,Saffron Paint Supply (fictional),5700,G-LANTERN,contractual,Consultant services,1,false
+E0003,2025-01-06,869.11,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0004,2025-01-24,534.83,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Pantry restock,1,false
+E0005,2025-01-31,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2025-01, Neighborhood Food Pantry",1,false
+E0006,2025-02-01,600.00,Oak Plaza Leasing (fictional),5800,G-LANTERN,rent,Rent 2025-02,1,false
+E0007,2025-02-08,775.31,Lamplight Evaluation Group (fictional),5700,G-LANTERN,contractual,Artist fee installment,1,false
+E0008,2025-02-08,849.05,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0009,2025-02-27,621.75,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Pantry restock,1,false
+E0010,2025-02-28,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2025-02, Neighborhood Food Pantry",1,false
+E0011,2025-02-28,514.78,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Pantry restock,1,false
+E0012,2025-03-01,600.00,Oak Plaza Leasing (fictional),5800,G-LANTERN,rent,Rent 2025-03,1,false
+E0013,2025-03-06,581.63,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0014,2025-03-07,508.09,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0015,2025-03-31,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2025-03, Neighborhood Food Pantry",1,false
+E0016,2025-04-01,600.00,Oak Plaza Leasing (fictional),5800,G-LANTERN,rent,Rent 2025-04,1,false
+E0017,2025-04-02,849.05,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0018,2025-04-07,454.61,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Pantry restock,1,false
+E0019,2025-04-07,554.89,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0020,2025-04-09,782.20,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Pantry restock,1,false
+E0021,2025-04-19,561.58,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0022,2025-04-30,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2025-04, Neighborhood Food Pantry",1,false
+E0023,2025-05-01,600.00,Oak Plaza Leasing (fictional),5800,G-LANTERN,rent,Rent 2025-05,1,false
+E0024,2025-05-03,855.74,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0025,2025-05-06,554.89,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0026,2025-05-06,795.57,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Pantry restock,1,false
+E0027,2025-05-09,822.31,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0028,2025-05-10,641.80,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0029,2025-05-16,441.24,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0030,2025-05-22,626.51,Lamplight Evaluation Group (fictional),5700,G-LANTERN,contractual,Artist fee installment,1,false
+E0031,2025-05-26,955.44,Saffron Paint Supply (fictional),5700,G-LANTERN,contractual,Consultant services,1,false
+E0032,2025-05-31,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2025-05, Neighborhood Food Pantry",1,false
+E0033,2025-06-01,600.00,Oak Plaza Leasing (fictional),5800,G-LANTERN,rent,Rent 2025-06,1,false
+E0034,2025-06-10,568.26,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0035,2025-06-15,849.05,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0036,2025-06-30,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2025-06, Neighborhood Food Pantry",1,false
+E0037,2025-07-01,800.00,Oak Plaza Leasing (fictional),5800,split,rent,Shared rent 2025-07,1,false
+E0038,2025-07-06,427.87,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0039,2025-07-07,675.23,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0040,2025-07-08,463.37,Tin Roof Travel Desk (fictional),5400,G-RIVER,travel,Mileage reimbursement,1,false
+E0041,2025-07-09,808.94,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0042,2025-07-13,215.80,Riverside Print Works (fictional),5300,G-RIVER,supplies,Classroom materials,1,false
+E0043,2025-07-17,286.92,Cobblestone Office Supply (fictional),5300,G-RIVER,supplies,Workshop kits,1,false
+E0044,2025-07-26,331.06,Riverside Print Works (fictional),5300,G-RIVER,supplies,Program supplies,1,false
+E0045,2025-07-27,389.59,Bluebird Bus Charter (fictional),5600,G-RIVER,participant_support,Take-home book packs,1,false
+E0046,2025-07-31,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2025-07, Neighborhood Food Pantry",1,false
+E0047,2025-07-31,940.00,Benefits provider (fictional),5150,G-RIVER,fringe,Fringe 20% 2025-07,1,false
+E0048,2025-07-31,4700.00,Payroll run (internal),5100,G-RIVER,personnel,"Payroll 2025-07, Youth Literacy Nights",1,false
+E0049,2025-08-01,800.00,Oak Plaza Leasing (fictional),5800,split,rent,Shared rent 2025-08,1,false
+E0050,2025-08-10,548.21,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0051,2025-08-11,1096.40,Saffron Paint Supply (fictional),5700,G-LANTERN,contractual,Artist fee installment,1,false
+E0052,2025-08-13,369.86,Bluebird Bus Charter (fictional),5600,G-RIVER,participant_support,Take-home book packs,1,false
+E0053,2025-08-16,257.17,Tin Roof Travel Desk (fictional),5400,G-LANTERN,travel,Training travel,1,false
+E0054,2025-08-16,340.87,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Workshop kits,1,false
+E0055,2025-08-22,808.94,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Pantry restock,1,false
+E0056,2025-08-24,517.81,Bluebird Bus Charter (fictional),5600,G-RIVER,participant_support,Participant meals,1,false
+E0057,2025-08-29,321.25,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Workshop kits,1,false
+E0058,2025-08-31,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2025-08, Neighborhood Food Pantry",1,false
+E0059,2025-08-31,940.00,Benefits provider (fictional),5150,G-RIVER,fringe,Fringe 20% 2025-08,1,false
+E0060,2025-08-31,4700.00,Payroll run (internal),5100,G-RIVER,personnel,"Payroll 2025-08, Youth Literacy Nights",1,false
+E0061,2025-09-01,147.14,Riverside Print Works (fictional),5300,G-RIVER,supplies,Workshop kits,1,false
+E0062,2025-09-01,800.00,Oak Plaza Leasing (fictional),5800,split,rent,Shared rent 2025-09,1,false
+E0063,2025-09-11,220.71,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Printing and copies,1,false
+E0064,2025-09-12,596.59,Riverside Print Works (fictional),5300,G-SPARROW,supplies,Brushes and rollers,1,false
+E0065,2025-09-15,755.45,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0066,2025-09-15,887.78,Riverside Print Works (fictional),5300,G-SPARROW,supplies,Brushes and rollers,1,false
+E0067,2025-09-19,930.39,Riverside Print Works (fictional),5300,G-SPARROW,supplies,Mural paint,1,false
+E0068,2025-09-20,685.48,Kettle Hill Catering (fictional),5600,G-RIVER,participant_support,Take-home book packs,1,false
+E0069,2025-09-21,842.36,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Pantry restock,1,false
+E0070,2025-09-23,674.71,Saffron Paint Supply (fictional),5300,G-SPARROW,supplies,Primer and sealant,1,false
+E0071,2025-09-26,379.73,Kettle Hill Catering (fictional),5600,G-RIVER,participant_support,Take-home book packs,1,false
+E0072,2025-09-28,501.41,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Pantry restock,1,false
+E0073,2025-09-30,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2025-09, Neighborhood Food Pantry",1,false
+E0074,2025-09-30,940.00,Benefits provider (fictional),5150,G-RIVER,fringe,Fringe 20% 2025-09,1,false
+E0075,2025-09-30,2400.00,In-kind volunteer tutors (fictional),5100,G-RIVER,personnel,"Volunteer tutoring hours, batch 1",1,true
+E0076,2025-09-30,4700.00,Payroll run (internal),5100,G-RIVER,personnel,"Payroll 2025-09, Youth Literacy Nights",1,false
+E0077,2025-09-30,1520.00,Payroll run (internal),5100,G-SPARROW,personnel,"Payroll 2025-09, Community Mural Project",1,false
+E0078,2025-10-01,800.00,Oak Plaza Leasing (fictional),5800,split,rent,Shared rent 2025-10,1,false
+E0079,2025-10-06,423.68,Paper Lantern Books (fictional),5300,G-ORBIT,supplies,Classroom materials,1,false
+E0080,2025-10-09,463.56,Bluebird Bus Charter (fictional),5600,G-RIVER,participant_support,Participant meals,1,false
+E0081,2025-10-10,383.65,Bluebird Bus Charter (fictional),5400,G-LANTERN,travel,Mileage reimbursement,1,false
+E0082,2025-10-11,775.51,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0083,2025-10-11,299.18,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Workshop kits,1,false
+E0084,2025-10-15,434.55,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0085,2025-10-17,1301.92,Saffron Paint Supply (fictional),5700,G-SPARROW,contractual,Consultant services,1,false
+E0086,2025-10-29,862.42,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0087,2025-10-31,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2025-10, Neighborhood Food Pantry",1,false
+E0088,2025-10-31,625.00,Benefits provider (fictional),5150,G-ORBIT,fringe,Fringe 20% 2025-10,1,false
+E0089,2025-10-31,3125.00,Payroll run (internal),5100,G-ORBIT,personnel,"Payroll 2025-10, Workforce Skills Cohort",1,false
+E0090,2025-10-31,403.97,Paper Lantern Books (fictional),5300,G-ORBIT,supplies,Printing and copies,1,false
+E0091,2025-10-31,940.00,Benefits provider (fictional),5150,G-RIVER,fringe,Fringe 20% 2025-10,1,false
+E0092,2025-10-31,4700.00,Payroll run (internal),5100,G-RIVER,personnel,"Payroll 2025-10, Youth Literacy Nights",1,false
+E0093,2025-10-31,1520.00,Payroll run (internal),5100,G-SPARROW,personnel,"Payroll 2025-10, Community Mural Project",1,false
+E0094,2025-11-01,800.00,Oak Plaza Leasing (fictional),5800,split,rent,Shared rent 2025-11,1,false
+E0095,2025-11-03,657.84,Saffron Paint Supply (fictional),5700,G-LANTERN,contractual,Consultant services,1,false
+E0096,2025-11-06,755.45,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0097,2025-11-06,183.92,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Classroom materials,1,false
+E0098,2025-11-12,6500.00,Gadget Barn Electronics (fictional),5500,G-RIVER,equipment,Book scanner (prior approval on file),1,false
+E0099,2025-11-18,414.50,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0100,2025-11-19,667.61,Riverside Print Works (fictional),5300,G-SPARROW,supplies,Mural paint,1,false
+E0101,2025-11-20,628.43,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0102,2025-11-23,695.29,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0103,2025-11-25,306.54,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Printing and copies,1,false
+E0104,2025-11-26,269.78,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Workshop kits,1,false
+E0105,2025-11-27,440.34,Riverside Print Works (fictional),5300,G-SPARROW,supplies,Mural paint,1,false
+E0106,2025-11-28,176.57,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Program supplies,1,false
+E0107,2025-11-30,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2025-11, Neighborhood Food Pantry",1,false
+E0108,2025-11-30,625.00,Benefits provider (fictional),5150,G-ORBIT,fringe,Fringe 20% 2025-11,1,false
+E0109,2025-11-30,3125.00,Payroll run (internal),5100,G-ORBIT,personnel,"Payroll 2025-11, Workforce Skills Cohort",1,false
+E0110,2025-11-30,940.00,Benefits provider (fictional),5150,G-RIVER,fringe,Fringe 20% 2025-11,1,false
+E0111,2025-11-30,4700.00,Payroll run (internal),5100,G-RIVER,personnel,"Payroll 2025-11, Youth Literacy Nights",1,false
+E0112,2025-11-30,1520.00,Payroll run (internal),5100,G-SPARROW,personnel,"Payroll 2025-11, Community Mural Project",1,false
+E0113,2025-12-01,800.00,Oak Plaza Leasing (fictional),5800,split,rent,Shared rent 2025-12,1,false
+E0114,2025-12-02,1341.37,Lamplight Evaluation Group (fictional),5700,G-SPARROW,contractual,Artist fee installment,1,false
+E0115,2025-12-03,665.67,Bluebird Bus Charter (fictional),5600,G-ORBIT,participant_support,Participant bus passes,1,false
+E0116,2025-12-04,320.55,Paper Lantern Books (fictional),5600,G-RIVER,participant_support,Participant bus passes,1,false
+E0117,2025-12-05,661.86,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0118,2025-12-05,742.08,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0119,2025-12-14,655.89,Kettle Hill Catering (fictional),5600,G-RIVER,participant_support,Participant bus passes,1,false
+E0120,2025-12-15,412.30,Riverside Print Works (fictional),5300,G-MAPLE,supplies,Brochure printing before award start,1,false
+E0121,2025-12-15,10000.00,Partner Org A (fictional),5750,G-ORBIT,subaward,Subaward invoice 1,1,false
+E0122,2025-12-17,548.21,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0123,2025-12-18,381.80,Bluebird Bus Charter (fictional),5400,G-SPARROW,travel,Training travel,1,false
+E0124,2025-12-22,304.09,Cobblestone Office Supply (fictional),5300,G-RIVER,supplies,Classroom materials,1,false
+E0125,2025-12-28,295.89,Kettle Hill Catering (fictional),5600,G-RIVER,participant_support,Participant meals,1,false
+E0126,2025-12-31,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2025-12, Neighborhood Food Pantry",1,false
+E0127,2025-12-31,467.98,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0128,2025-12-31,625.00,Benefits provider (fictional),5150,G-ORBIT,fringe,Fringe 20% 2025-12,1,false
+E0129,2025-12-31,2600.00,In-kind trainer hours (fictional),5100,G-ORBIT,personnel,"Donated trainer time, batch 1",1,true
+E0130,2025-12-31,3125.00,Payroll run (internal),5100,G-ORBIT,personnel,"Payroll 2025-12, Workforce Skills Cohort",1,false
+E0131,2025-12-31,940.00,Benefits provider (fictional),5150,G-RIVER,fringe,Fringe 20% 2025-12,1,false
+E0132,2025-12-31,2600.00,In-kind volunteer tutors (fictional),5100,G-RIVER,personnel,"Volunteer tutoring hours, batch 2",1,true
+E0133,2025-12-31,4700.00,Payroll run (internal),5100,G-RIVER,personnel,"Payroll 2025-12, Youth Literacy Nights",1,false
+E0134,2025-12-31,1520.00,Payroll run (internal),5100,G-SPARROW,personnel,"Payroll 2025-12, Community Mural Project",1,false
+E0135,2026-01-01,265.40,Riverside Print Works (fictional),5300,G-MAPLE,supplies,Rider sign-up cards (first day of period),1,false
+E0136,2026-01-01,800.00,Oak Plaza Leasing (fictional),5800,split,rent,Shared rent 2026-01,1,false
+E0137,2026-01-03,333.51,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Workshop kits,1,false
+E0138,2026-01-06,495.05,Tin Roof Travel Desk (fictional),5400,G-RIVER,travel,Mileage reimbursement,1,false
+E0139,2026-01-08,909.08,Riverside Print Works (fictional),5300,G-SPARROW,supplies,Mural paint,1,false
+E0140,2026-01-09,245.23,Riverside Print Works (fictional),5300,G-RIVER,supplies,Program supplies,1,false
+E0141,2026-01-10,2465.75,Saffron Paint Supply (fictional),5700,G-SPARROW,contractual,Artist fee installment,1,false
+E0142,2026-01-16,636.16,Kettle Hill Catering (fictional),5600,G-RIVER,participant_support,Take-home book packs,1,false
+E0143,2026-01-17,522.40,Gearbox Garage (fictional),5900,G-MAPLE,vehicle_ops,Van maintenance,1,false
+E0144,2026-01-19,505.92,Bluebird Bus Charter (fictional),5400,G-LANTERN,travel,Site visit travel,1,false
+E0145,2026-01-20,277.11,Riverside Print Works (fictional),5300,G-RIVER,supplies,Classroom materials,1,false
+E0146,2026-01-21,321.24,Tin Roof Travel Desk (fictional),5400,G-ORBIT,travel,Training travel,1,false
+E0147,2026-01-22,522.40,Northgate Fuel Co-op (fictional),5900,G-MAPLE,vehicle_ops,Van fuel,1,false
+E0148,2026-01-22,235.42,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Printing and copies,1,false
+E0149,2026-01-27,368.32,Tin Roof Travel Desk (fictional),5400,G-RIVER,travel,Site visit travel,1,false
+E0150,2026-01-29,795.57,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Pantry restock,1,false
+E0151,2026-01-31,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2026-01, Neighborhood Food Pantry",1,false
+E0152,2026-01-31,640.00,Benefits provider (fictional),5150,G-MAPLE,fringe,Fringe 20% 2026-01,1,false
+E0153,2026-01-31,3200.00,Payroll run (internal),5100,G-MAPLE,personnel,"Payroll 2026-01, Senior Ride Share",1,false
+E0154,2026-01-31,375.14,Paper Lantern Books (fictional),5300,G-MAPLE,supplies,Classroom materials,1,false
+E0155,2026-01-31,625.00,Benefits provider (fictional),5150,G-ORBIT,fringe,Fringe 20% 2026-01,1,false
+E0156,2026-01-31,3125.00,Payroll run (internal),5100,G-ORBIT,personnel,"Payroll 2026-01, Workforce Skills Cohort",1,false
+E0157,2026-01-31,940.00,Benefits provider (fictional),5150,G-RIVER,fringe,Fringe 20% 2026-01,1,false
+E0158,2026-01-31,4700.00,Payroll run (internal),5100,G-RIVER,personnel,"Payroll 2026-01, Youth Literacy Nights",1,false
+E0159,2026-01-31,1520.00,Payroll run (internal),5100,G-SPARROW,personnel,"Payroll 2026-01, Community Mural Project",1,false
+E0160,2026-02-01,326.16,Riverside Print Works (fictional),5300,G-RIVER,supplies,Workshop kits,1,false
+E0161,2026-02-01,800.00,Oak Plaza Leasing (fictional),5800,split,rent,Shared rent 2026-02,1,false
+E0162,2026-02-02,603.25,Northgate Fuel Co-op (fictional),5900,G-MAPLE,vehicle_ops,Van maintenance,1,false
+E0163,2026-02-03,248.19,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Reading circle books,1,false
+E0164,2026-02-03,248.19,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Reading circle books (receipt entered twice),1,false
+E0165,2026-02-03,285.15,Bluebird Bus Charter (fictional),5400,G-RIVER,travel,Mileage reimbursement,1,false
+E0166,2026-02-07,877.12,Saffron Paint Supply (fictional),5700,G-LANTERN,contractual,Artist fee installment,1,false
+E0167,2026-02-08,210.90,Riverside Print Works (fictional),5300,G-RIVER,supplies,Program supplies,1,false
+E0168,2026-02-10,7200.00,Gadget Barn Electronics (fictional),5500,G-ORBIT,equipment,Training display cart,1,false
+E0169,2026-02-10,2209.31,Saffron Paint Supply (fictional),5700,G-SPARROW,contractual,Consultant services,1,false
+E0170,2026-02-10,759.94,Riverside Print Works (fictional),5300,G-SPARROW,supplies,Brushes and rollers,1,false
+E0171,2026-02-11,842.36,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Pantry restock,1,false
+E0172,2026-02-11,404.24,Northgate Fuel Co-op (fictional),5900,G-MAPLE,vehicle_ops,Van fuel,1,false
+E0173,2026-02-13,590.24,Bluebird Bus Charter (fictional),5400,G-LANTERN,travel,Mileage reimbursement,1,false
+E0174,2026-02-14,186.40,Juniper Grocers Wholesale (fictional),6900,G-LANTERN,alcohol,Volunteer appreciation wine,1,false
+E0175,2026-02-15,615.69,Gearbox Garage (fictional),5900,G-MAPLE,vehicle_ops,Van fuel,1,false
+E0176,2026-02-17,328.70,Tin Roof Travel Desk (fictional),5400,G-RIVER,travel,Training travel,1,false
+E0177,2026-02-22,994.31,Riverside Print Works (fictional),5300,G-SPARROW,supplies,Brushes and rollers,1,false
+E0178,2026-02-24,489.88,Cobblestone Office Supply (fictional),5300,G-MAPLE,supplies,Workshop kits,1,false
+E0179,2026-02-24,601.64,Paper Lantern Books (fictional),5600,G-RIVER,participant_support,Take-home book packs,1,false
+E0180,2026-02-24,245.23,Riverside Print Works (fictional),5300,G-RIVER,supplies,Workshop kits,1,false
+E0181,2026-02-25,497.53,Northgate Fuel Co-op (fictional),5900,G-MAPLE,vehicle_ops,Van fuel,1,false
+E0182,2026-02-27,2700.00,In-kind trainer hours (fictional),5100,G-ORBIT,personnel,"Donated trainer time, batch 2",1,true
+E0183,2026-02-28,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2026-02, Neighborhood Food Pantry",1,false
+E0184,2026-02-28,640.00,Benefits provider (fictional),5150,G-MAPLE,fringe,Fringe 20% 2026-02,1,false
+E0185,2026-02-28,3200.00,Payroll run (internal),5100,G-MAPLE,personnel,"Payroll 2026-02, Senior Ride Share",1,false
+E0186,2026-02-28,625.00,Benefits provider (fictional),5150,G-ORBIT,fringe,Fringe 20% 2026-02,1,false
+E0187,2026-02-28,3125.00,Payroll run (internal),5100,G-ORBIT,personnel,"Payroll 2026-02, Workforce Skills Cohort",1,false
+E0188,2026-02-28,940.00,Benefits provider (fictional),5150,G-RIVER,fringe,Fringe 20% 2026-02,1,false
+E0189,2026-02-28,2450.00,In-kind volunteer tutors (fictional),5100,G-RIVER,personnel,"Volunteer tutoring hours, batch 3",1,true
+E0190,2026-02-28,4700.00,Payroll run (internal),5100,G-RIVER,personnel,"Payroll 2026-02, Youth Literacy Nights",1,false
+E0191,2026-02-28,1520.00,Payroll run (internal),5100,G-SPARROW,personnel,"Payroll 2026-02, Community Mural Project",1,false
+E0192,2026-03-01,800.00,Oak Plaza Leasing (fictional),5800,split,rent,Shared rent 2026-03,1,false
+E0193,2026-03-08,548.21,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Pantry restock,1,false
+E0194,2026-03-08,433.24,Riverside Print Works (fictional),5300,G-SPARROW,supplies,Primer and sealant,1,false
+E0195,2026-03-09,1875.00,Tin Roof Travel Desk (fictional),5400,G-RIVER,travel,Conference airfare and lodging,1,false
+E0196,2026-03-15,10000.00,Partner Org A (fictional),5750,G-ORBIT,subaward,Subaward invoice 2,1,false
+E0197,2026-03-18,979.81,Paper Lantern Books (fictional),5600,G-ORBIT,participant_support,Participant bus passes,1,false
+E0198,2026-03-19,493.15,Bluebird Bus Charter (fictional),5600,G-RIVER,participant_support,Participant bus passes,1,false
+E0199,2026-03-20,318.80,Riverside Print Works (fictional),5300,G-RIVER,supplies,Program supplies,1,false
+E0200,2026-03-23,244.52,Tin Roof Travel Desk (fictional),5400,G-ORBIT,travel,Mileage reimbursement,1,false
+E0201,2026-03-24,728.71,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0202,2026-03-24,636.16,Kettle Hill Catering (fictional),5600,G-RIVER,participant_support,Participant bus passes,1,false
+E0203,2026-03-24,511.36,Riverside Print Works (fictional),5300,G-SPARROW,supplies,Mural paint,1,false
+E0204,2026-03-25,852.03,Gearbox Garage (fictional),5900,G-MAPLE,vehicle_ops,Van maintenance,1,false
+E0205,2026-03-25,149.59,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Classroom materials,1,false
+E0206,2026-03-30,236.47,Riverside Print Works (fictional),5300,G-ORBIT,supplies,Classroom materials,1,false
+E0207,2026-03-31,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2026-03, Neighborhood Food Pantry",1,false
+E0208,2026-03-31,640.00,Benefits provider (fictional),5150,G-MAPLE,fringe,Fringe 20% 2026-03,1,false
+E0209,2026-03-31,1200.00,In-kind volunteer drivers (fictional),5100,G-MAPLE,personnel,Volunteer driver hours,1,true
+E0210,2026-03-31,3200.00,Payroll run (internal),5100,G-MAPLE,personnel,"Payroll 2026-03, Senior Ride Share",1,false
+E0211,2026-03-31,1025.00,Benefits provider (fictional),5150,G-ORBIT,fringe,Fringe 20% 2026-03,1,false
+E0212,2026-03-31,5125.00,Payroll run (internal),5100,G-ORBIT,personnel,"Payroll 2026-03, Workforce Skills Cohort",1,false
+E0213,2026-03-31,940.00,Benefits provider (fictional),5150,G-RIVER,fringe,Fringe 20% 2026-03,1,false
+E0214,2026-03-31,4700.00,Payroll run (internal),5100,G-RIVER,personnel,"Payroll 2026-03, Youth Literacy Nights",1,false
+E0215,2026-03-31,1520.00,Payroll run (internal),5100,G-SPARROW,personnel,"Payroll 2026-03, Community Mural Project",1,false
+E0216,2026-04-01,800.00,Oak Plaza Leasing (fictional),5800,split,rent,Shared rent 2026-04,1,false
+E0217,2026-04-02,578.38,Northgate Fuel Co-op (fictional),5900,G-MAPLE,vehicle_ops,Van fuel,1,false
+E0218,2026-04-07,181.47,Riverside Print Works (fictional),5300,G-RIVER,supplies,Workshop kits,1,false
+E0219,2026-04-08,802.26,Gearbox Garage (fictional),5900,G-MAPLE,vehicle_ops,Van maintenance,1,false
+E0220,2026-04-08,527.26,Tin Roof Travel Desk (fictional),5400,G-SPARROW,travel,Training travel,1,false
+E0221,2026-04-12,728.71,Juniper Grocers Wholesale (fictional),5300,G-LANTERN,supplies,Fresh produce order,1,false
+E0222,2026-04-13,171.66,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Classroom materials,1,false
+E0223,2026-04-14,282.47,Bluebird Bus Charter (fictional),5400,G-LANTERN,travel,Training travel,1,false
+E0224,2026-04-15,542.84,Riverside Print Works (fictional),5300,G-MAPLE,supplies,Workshop kits,1,false
+E0225,2026-04-18,245.00,Cobblestone Office Supply (fictional),5300,unassigned,supplies,"Printer toner, grant not chosen yet",1,false
+E0226,2026-04-19,762.14,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Shelf-stable food order,1,false
+E0227,2026-04-21,361.90,Paper Lantern Books (fictional),5300,G-MAPLE,supplies,Classroom materials,1,false
+E0228,2026-04-21,299.18,Cobblestone Office Supply (fictional),5300,G-RIVER,supplies,Printing and copies,1,false
+E0229,2026-04-22,4600.00,Gadget Barn Electronics (fictional),5500,G-ORBIT,equipment,Four training laptops,4,false
+E0230,2026-04-23,583.40,Kettle Hill Catering (fictional),5600,G-ORBIT,participant_support,Take-home book packs,1,false
+E0231,2026-04-24,525.19,Paper Lantern Books (fictional),5300,G-MAPLE,supplies,Printing and copies,1,false
+E0232,2026-04-26,717.32,Saffron Paint Supply (fictional),5300,G-SPARROW,supplies,Primer and sealant,1,false
+E0233,2026-04-26,830.28,Tin Roof Travel Desk (fictional),5400,G-SPARROW,travel,Mileage reimbursement,1,false
+E0234,2026-04-28,419.18,Kettle Hill Catering (fictional),5600,G-RIVER,participant_support,Take-home book packs,1,false
+E0235,2026-04-30,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2026-04, Neighborhood Food Pantry",1,false
+E0236,2026-04-30,640.00,Benefits provider (fictional),5150,G-MAPLE,fringe,Fringe 20% 2026-04,1,false
+E0237,2026-04-30,3200.00,Payroll run (internal),5100,G-MAPLE,personnel,"Payroll 2026-04, Senior Ride Share",1,false
+E0238,2026-04-30,625.00,Benefits provider (fictional),5150,G-ORBIT,fringe,Fringe 20% 2026-04,1,false
+E0239,2026-04-30,2800.00,In-kind trainer hours (fictional),5100,G-ORBIT,personnel,"Donated trainer time, batch 3",1,true
+E0240,2026-04-30,3125.00,Payroll run (internal),5100,G-ORBIT,personnel,"Payroll 2026-04, Workforce Skills Cohort",1,false
+E0241,2026-04-30,940.00,Benefits provider (fictional),5150,G-RIVER,fringe,Fringe 20% 2026-04,1,false
+E0242,2026-04-30,2550.00,In-kind volunteer tutors (fictional),5100,G-RIVER,personnel,"Volunteer tutoring hours, batch 4",1,true
+E0243,2026-04-30,4700.00,Payroll run (internal),5100,G-RIVER,personnel,"Payroll 2026-04, Youth Literacy Nights",1,false
+E0244,2026-04-30,1520.00,Payroll run (internal),5100,G-SPARROW,personnel,"Payroll 2026-04, Community Mural Project",1,false
+E0245,2026-05-01,182.19,Bluebird Bus Charter (fictional),5400,G-ORBIT,travel,Site visit travel,1,false
+E0246,2026-05-01,800.00,Oak Plaza Leasing (fictional),5800,split,rent,Shared rent 2026-05,1,false
+E0247,2026-05-02,653.00,Gearbox Garage (fictional),5900,G-MAPLE,vehicle_ops,Van fuel,1,false
+E0248,2026-05-03,591.79,Kettle Hill Catering (fictional),5600,G-RIVER,participant_support,Take-home book packs,1,false
+E0249,2026-05-04,10400.00,Lamplight Evaluation Group (fictional),5700,G-RIVER,contractual,"Evaluation consultant, phase 1",1,false
+E0250,2026-05-05,603.25,Northgate Fuel Co-op (fictional),5900,G-MAPLE,vehicle_ops,Van fuel,1,false
+E0251,2026-05-07,870.67,Gearbox Garage (fictional),5900,G-MAPLE,vehicle_ops,Van maintenance,1,false
+E0252,2026-05-09,497.16,Riverside Print Works (fictional),5300,G-SPARROW,supplies,Brushes and rollers,1,false
+E0253,2026-05-12,839.58,Northgate Fuel Co-op (fictional),5900,G-MAPLE,vehicle_ops,Van maintenance,1,false
+E0254,2026-05-12,310.00,Harbor Light Utilities (fictional),5810,split,utilities,Shared utilities,1,false
+E0255,2026-05-15,284.47,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Workshop kits,1,false
+E0256,2026-05-16,433.97,Bluebird Bus Charter (fictional),5600,G-RIVER,participant_support,Participant bus passes,1,false
+E0257,2026-05-20,388.37,Riverside Print Works (fictional),5300,G-MAPLE,supplies,Classroom materials,1,false
+E0258,2026-05-20,3000.00,Partner Org B (fictional),5750,G-ORBIT,subaward,Subaward invoice 1,1,false
+E0259,2026-05-21,987.21,Saffron Paint Supply (fictional),5300,G-SPARROW,supplies,Brushes and rollers,1,false
+E0260,2026-05-23,478.87,Northgate Fuel Co-op (fictional),5900,G-MAPLE,vehicle_ops,Van maintenance,1,false
+E0261,2026-05-23,762.90,Paper Lantern Books (fictional),5600,G-ORBIT,participant_support,Participant bus passes,1,false
+E0262,2026-05-26,441.34,Riverside Print Works (fictional),5300,G-MAPLE,supplies,Printing and copies,1,false
+E0263,2026-05-26,838.06,Saffron Paint Supply (fictional),5300,G-SPARROW,supplies,Mural paint,1,false
+E0264,2026-05-27,179.02,Riverside Print Works (fictional),5300,G-RIVER,supplies,Classroom materials,1,false
+E0265,2026-05-28,520.00,Cobblestone Office Supply (fictional),5300,G-COMET,supplies,Charged to a mistyped grant id,1,false
+E0266,2026-05-29,459.41,Bluebird Bus Charter (fictional),5400,G-RIVER,travel,Site visit travel,1,false
+E0267,2026-05-31,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2026-05, Neighborhood Food Pantry",1,false
+E0268,2026-05-31,640.00,Benefits provider (fictional),5150,G-MAPLE,fringe,Fringe 20% 2026-05,1,false
+E0269,2026-05-31,3200.00,Payroll run (internal),5100,G-MAPLE,personnel,"Payroll 2026-05, Senior Ride Share",1,false
+E0270,2026-05-31,625.00,Benefits provider (fictional),5150,G-ORBIT,fringe,Fringe 20% 2026-05,1,false
+E0271,2026-05-31,3125.00,Payroll run (internal),5100,G-ORBIT,personnel,"Payroll 2026-05, Workforce Skills Cohort",1,false
+E0272,2026-05-31,940.00,Benefits provider (fictional),5150,G-RIVER,fringe,Fringe 20% 2026-05,1,false
+E0273,2026-05-31,4700.00,Payroll run (internal),5100,G-RIVER,personnel,"Payroll 2026-05, Youth Literacy Nights",1,false
+E0274,2026-05-31,2643.29,Saffron Paint Supply (fictional),5700,G-SPARROW,contractual,Consultant services,1,false
+E0275,2026-05-31,1520.00,Payroll run (internal),5100,G-SPARROW,personnel,"Payroll 2026-05, Community Mural Project",1,false
+E0276,2026-06-01,800.00,Oak Plaza Leasing (fictional),5800,split,rent,Shared rent 2026-06,1,false
+E0277,2026-06-05,618.68,Lamplight Evaluation Group (fictional),5700,G-LANTERN,contractual,Artist fee installment,1,false
+E0278,2026-06-11,338.42,Paper Lantern Books (fictional),5300,G-RIVER,supplies,Classroom materials,1,false
+E0279,2026-06-15,597.03,Northgate Fuel Co-op (fictional),5900,G-MAPLE,vehicle_ops,Van maintenance,1,false
+E0280,2026-06-15,808.48,Gearbox Garage (fictional),5900,G-MAPLE,vehicle_ops,Van maintenance,1,false
+E0281,2026-06-15,7500.00,Partner Org A (fictional),5750,G-ORBIT,subaward,Subaward invoice 3,1,false
+E0282,2026-06-15,660.82,Bluebird Bus Charter (fictional),5600,G-RIVER,participant_support,Participant bus passes,1,false
+E0283,2026-06-17,635.10,Cobblestone Office Supply (fictional),5300,G-LANTERN,supplies,Pantry restock,1,false
+E0284,2026-06-18,610.79,Riverside Print Works (fictional),5300,G-SPARROW,supplies,Primer and sealant,1,false
+E0285,2026-06-19,379.36,Northgate Fuel Co-op (fictional),5900,G-MAPLE,vehicle_ops,Van fuel,1,false
+E0286,2026-06-20,448.77,Paper Lantern Books (fictional),5600,G-RIVER,participant_support,Participant bus passes,1,false
+E0287,2026-06-22,338.28,Cobblestone Office Supply (fictional),5300,G-ORBIT,supplies,Workshop kits,1,false
+E0288,2026-06-24,677.88,Gearbox Garage (fictional),5900,G-MAPLE,vehicle_ops,Van maintenance,1,false
+E0289,2026-06-26,445.75,Paper Lantern Books (fictional),5300,G-MAPLE,supplies,Classroom materials,1,false
+E0290,2026-06-30,2925.00,Payroll run (internal),5100,G-LANTERN,personnel,"Payroll 2026-06, Neighborhood Food Pantry",1,false
+E0291,2026-06-30,640.00,Benefits provider (fictional),5150,G-MAPLE,fringe,Fringe 20% 2026-06,1,false
+E0292,2026-06-30,3200.00,Payroll run (internal),5100,G-MAPLE,personnel,"Payroll 2026-06, Senior Ride Share",1,false
+E0293,2026-06-30,625.00,Benefits provider (fictional),5150,G-ORBIT,fringe,Fringe 20% 2026-06,1,false
+E0294,2026-06-30,2900.00,In-kind trainer hours (fictional),5100,G-ORBIT,personnel,"Donated trainer time, batch 4",1,true
+E0295,2026-06-30,3125.00,Payroll run (internal),5100,G-ORBIT,personnel,"Payroll 2026-06, Workforce Skills Cohort",1,false
+E0296,2026-06-30,940.00,Benefits provider (fictional),5150,G-RIVER,fringe,Fringe 20% 2026-06,1,false
+E0297,2026-06-30,2500.00,In-kind volunteer tutors (fictional),5100,G-RIVER,personnel,"Volunteer tutoring hours, batch 5",1,true
+E0298,2026-06-30,4700.00,Payroll run (internal),5100,G-RIVER,personnel,"Payroll 2026-06, Youth Literacy Nights",1,false
+E0299,2026-06-30,1520.00,Payroll run (internal),5100,G-SPARROW,personnel,"Payroll 2026-06, Community Mural Project",1,false

@@ -1,0 +1,15 @@
+Linear projection as of 2026-06-30: projected = spent x total_days / elapsed_days (half-up to cents)
+
+Grant            Award        Spent     Days    Projected  Award - projected
+---------  -----------  -----------  -------  -----------  -----------------
+G-RIVER    $240,000.00  $117,058.82  365/730  $234,117.64          $5,882.36
+G-LANTERN  $150,000.00  $111,319.36  546/730  $148,833.58          $1,166.42
+G-MAPLE     $90,000.00   $44,383.57  181/365   $89,502.78            $497.22
+G-ORBIT    $300,000.00   $91,548.17  273/730  $244,799.14         $55,200.86
+G-SPARROW   $40,000.00   $40,274.71  303/365   $48,515.74         -$8,515.74
+
+G-RIVER: 117058.82 spent over 365 of 730 days; 117058.82 x 730 / 365 = 234117.64 projected vs award 240000.00
+G-LANTERN: 111319.36 spent over 546 of 730 days; 111319.36 x 730 / 546 = 148833.58 projected vs award 150000.00
+G-MAPLE: 44383.57 spent over 181 of 365 days; 44383.57 x 365 / 181 = 89502.78 projected vs award 90000.00
+G-ORBIT: 91548.17 spent over 273 of 730 days; 91548.17 x 730 / 273 = 244799.14 projected vs award 300000.00
+G-SPARROW: 40274.71 spent over 303 of 365 days; 40274.71 x 365 / 303 = 48515.74 projected vs award 40000.00
